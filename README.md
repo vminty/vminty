@@ -2,7 +2,7 @@
 
 I build AI agents and automations that do real work inside a business, and the internal tools around them.
 
-Computer engineer. Three years in aviation supply (AOG, inventory), then co-built several e-commerce brands and the software that runs them: order and returns panels, production tracking, reporting, storefronts. Most of that work now runs through AI agents I set up and supervise.
+Computer engineer. Over two years in aviation supply (AOG, inventory), alongside co-building several e-commerce brands and the software that runs them: order and returns panels, production tracking, reporting, storefronts. Most of that work now runs through AI agents I set up and supervise.
 
 **What I do for clients**
 
